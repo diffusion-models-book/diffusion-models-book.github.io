@@ -1,11 +1,6 @@
 <!--
-  PLACEHOLDERS TO REPLACE BEFORE PUBLISHING
-  YOUR-ORG        -> your GitHub organization or username (e.g. diffusion-models-book)
-  YOUR-REPO       -> this repository's name (e.g. code)
-  BOOK-EMAIL      -> the book's feedback address (e.g. diffusionmodelsbook@gmail.com)
-  SPRINGER-LINK   -> the book's page on Springer
-  WEBSITE-LINK    -> the book website, once it is live
-  MANIFOLD-LINK / SIGMA-LINK -> links to Manifold and Sigma
+  STILL TO REPLACE: SPRINGER-LINK, MANIFOLD-LINK, SIGMA-LINK, the Manifold/Sigma one-liners, and YEAR in the citation.
+  This README assumes it lives in the repo diffusion-models-book/code.
 -->
 
 <div align="center">
@@ -19,7 +14,7 @@
 <br>
 
 [![Publisher](https://img.shields.io/badge/Publisher-Springer%20Nature-1F4E79?style=for-the-badge)](SPRINGER-LINK)
-[![Website](https://img.shields.io/badge/Website-coming%20soon-2C7A6B?style=for-the-badge)](WEBSITE-LINK)
+[![Website](https://img.shields.io/badge/Website-under%20construction-2C7A6B?style=for-the-badge)](https://diffusion-models-book.github.io)
 [![Slides](https://img.shields.io/badge/Slides-for%20instructors-6B5B95?style=for-the-badge)](#-for-instructors)
 [![Code](https://img.shields.io/badge/Code-per%20chapter-3F7355?style=for-the-badge&logo=python&logoColor=white)](#-code)
 [![Errata](https://img.shields.io/badge/Errata-report%20an%20error-B5523B?style=for-the-badge)](#-errata-and-feedback)
@@ -175,10 +170,10 @@ Teaching a course on generative models or diffusion? This repository is built fo
 
 - 🖥️ **Lecture slides for every chapter**, as PDF plus editable source, free to adapt for your course
 - 🗓️ **Sample syllabi** built on the book's reading paths, such as a full graduate semester, a short module on core diffusion (Parts III–IV), and a theory seminar (Parts II and V)
-- 📝 **Exercise solutions** available to verified instructors on request: email **BOOK-EMAIL** from your institutional address
+- 📝 **Exercise solutions** available to verified instructors on request: email **diffusion.models.book@gmail.com** from your institutional address
 
 > [!TIP]
-> Using the book in a course? Let us know at **BOOK-EMAIL** and we'll list your course here.
+> Using the book in a course? Let us know at **diffusion.models.book@gmail.com** and we'll list your course here.
 
 ---
 
@@ -187,8 +182,8 @@ Teaching a course on generative models or diffusion? This repository is built fo
 Runnable, from-scratch implementations that follow the book's notation, organized by chapter.
 
 ```bash
-git clone https://github.com/YOUR-ORG/YOUR-REPO.git
-cd YOUR-REPO
+git clone https://github.com/diffusion-models-book/code.git
+cd code
 conda env create -f environment.yml
 conda activate dgm-book
 ```
@@ -213,8 +208,8 @@ Found a typo, an error in a derivation, or a bug in the code? Thank you, it help
 
 | How | Where |
 |---|---|
-| 📧 Email | **BOOK-EMAIL** |
-| 🐞 GitHub | [Open an issue](https://github.com/YOUR-ORG/YOUR-REPO/issues/new) with the label `erratum` |
+| 📧 Email | **diffusion.models.book@gmail.com** |
+| 🐞 GitHub | [Open an issue](https://github.com/diffusion-models-book/code/issues/new) with the label `erratum` |
 
 Please include the **chapter, section, page number**, and what you expected. Confirmed corrections will be listed in [`ERRATA.md`](ERRATA.md), with thanks to everyone who reports one.
 
@@ -252,7 +247,7 @@ Please include the **chapter, section, page number**, and what you expected. Con
   author    = {Moraffah, Bahman},
   title     = {Diffusion Generative Models: Theory, Dynamics, and Scale},
   publisher = {Springer Nature},
-  year      = {2027}
+  year      = {YEAR}
 }
 ```
 
@@ -260,7 +255,7 @@ Please include the **chapter, section, page number**, and what you expected. Con
 
 <div align="center">
 
-**Made with care in Worcester, MA** &nbsp;·&nbsp; 📧 BOOK-EMAIL &nbsp;·&nbsp; 🌐 [Website](WEBSITE-LINK)
+**Made with care in Worcester, MA** &nbsp;·&nbsp; 📧 diffusion.models.book@gmail.com &nbsp;·&nbsp; 🌐 [Website](https://diffusion-models-book.github.io)
 
 <sub>Slides and code © Bahman Moraffah. Book content © Springer Nature. This repository does not contain the book.</sub>
 
