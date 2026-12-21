@@ -252,7 +252,7 @@ Please include the **chapter, section, page number**, and what you expected. Con
   author    = {Moraffah, Bahman},
   title     = {Diffusion Generative Models: Theory, Dynamics, and Scale},
   publisher = {Springer Nature},
-  year      = {YEAR}
+  year      = {2027}
 }
 ```
 
